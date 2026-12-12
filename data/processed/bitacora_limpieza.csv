@@ -1,0 +1,50 @@
+﻿fuente,problema,filas_afectadas,decision,justificacion
+Padrón,Duplicados exactos originales,0,Eliminar repeticiones exactas,Evitar doble conteo
+Padrón,Registros marcados como borrados en DBF,0,No cargar,Marca de borrado del formato DBF
+Padrón,Exclusión de campos no analíticos,112724,Conservar 10 de 59 columnas,Minimización de datos y privacidad
+Locales,Duplicados exactos originales,0,Eliminar repeticiones exactas,Evitar doble conteo
+Locales,Registros marcados como borrados en DBF,0,No cargar,Marca de borrado del formato DBF
+Locales,Exclusión de campos no analíticos,67145,Conservar 4 de 188 columnas,Minimización de datos y privacidad
+Padrón,Normalización de texto,17668,"Mayúsculas, espacios y vacíos",Homogeneizar formatos
+Locales,Normalización de texto,919,"Mayúsculas, espacios y vacíos",Homogeneizar formatos
+Padrón,COD_MOD: formato de clave,0,Validar longitud y rellenar ceros,Preservar identificadores y evitar uniones incorrectas
+Padrón,ANEXO: formato de clave,0,Validar longitud y rellenar ceros,Preservar identificadores y evitar uniones incorrectas
+Padrón,CODLOCAL: formato de clave,0,Validar longitud y rellenar ceros,Preservar identificadores y evitar uniones incorrectas
+Locales,CODLOCAL: formato de clave,0,Validar longitud y rellenar ceros,Preservar identificadores y evitar uniones incorrectas
+Padrón,Fuera del alcance,58686,Excluir,Solo primaria y secundaria
+Locales,Fecha de envío fuera de 2025 o faltante,0,Conservar y revisar,"El año censal lo define la publicación oficial, no la fecha de envío"
+Padrón,AREA_CENSO: códigos inválidos,0,Convertir a NA,Dominio oficial del diccionario
+Padrón,GESTION: códigos inválidos,0,Convertir a NA,Dominio oficial del diccionario
+Locales,P3230: códigos inválidos,0,Convertir a NA,Dominio oficial del diccionario
+Padrón,TALUM: inválidos,0,Convertir a NA,Los conteos deben ser enteros no negativos
+Padrón,TALUM: conversión a número,54038,Convertir a entero,Los campos DBF se leyeron inicialmente como texto
+Padrón,TALUM: faltantes,0,Conservar NA,No inventar cantidades
+Padrón,TALUM: atípicos IQR,6341,Conservar y señalar,Extremos pueden representar servicios grandes; IQR no prueba error
+Padrón,TDOC: inválidos,0,Convertir a NA,Los conteos deben ser enteros no negativos
+Padrón,TDOC: conversión a número,54038,Convertir a entero,Los campos DBF se leyeron inicialmente como texto
+Padrón,TDOC: faltantes,0,Conservar NA,No inventar cantidades
+Padrón,TDOC: atípicos IQR,5537,Conservar y señalar,Extremos pueden representar servicios grandes; IQR no prueba error
+Padrón,TSEC: inválidos,0,Convertir a NA,Los conteos deben ser enteros no negativos
+Padrón,TSEC: conversión a número,54038,Convertir a entero,Los campos DBF se leyeron inicialmente como texto
+Padrón,TSEC: faltantes,0,Conservar NA,No inventar cantidades
+Padrón,TSEC: atípicos IQR,15753,Conservar y señalar,Extremos pueden representar servicios grandes; IQR no prueba error
+Locales,P3230_SI: inválidos,0,Convertir a NA,Los conteos deben ser enteros no negativos
+Locales,P3230_SI: conversión a número,67145,Convertir a entero,Los campos DBF se leyeron inicialmente como texto
+Locales,P3230_SI: faltantes,0,Conservar NA,No inventar cantidades
+Locales,P3230_SI: atípicos IQR,787,Conservar y señalar,Extremos pueden representar servicios grandes; IQR no prueba error
+Locales,No tiene internet pero registra líneas,0,Acceso y líneas a NA; marcar contradicción,No elegir arbitrariamente entre respuestas
+Locales,Cero estructural de líneas,0,Asignar 0,Respuesta explícita: no cuenta con servicio
+Locales,Internet sí con cero líneas,2524,Líneas a NA; conservar respuesta de acceso,Cantidad inconsistente
+Padrón,D_DPTO: faltantes,0,Conservar NA,Distinguir ausencia de información de respuesta negativa
+Padrón,AREA_CENSO: faltantes,0,Conservar NA,Distinguir ausencia de información de respuesta negativa
+Padrón,GESTION: faltantes,0,Conservar NA,Distinguir ausencia de información de respuesta negativa
+Locales,P3230: faltantes,919,Conservar NA,Distinguir ausencia de información de respuesta negativa
+Padrón,Clave principal incompleta,0,Excluir filas,Identidad no verificable
+Padrón,Duplicados tras normalización,0,Eliminar repetidos,Mismos campos analíticos
+Padrón,Clave repetida con datos distintos,0,Excluir todas las filas conflictivas,Evitar seleccionar registros sin evidencia
+Locales,Clave principal incompleta,0,Excluir filas,Identidad no verificable
+Locales,Duplicados tras normalización,0,Eliminar repetidos,Mismos campos analíticos
+Locales,Clave repetida con datos distintos,0,Excluir todas las filas conflictivas,Evitar seleccionar registros sin evidencia
+Padrón,CODLOCAL faltante,0,Conservar servicio sin enlace,Permite medir cobertura de integración
+Integración,Sin correspondencia de local,1612,Conservar con NA,No equivale a no tener internet
+Integración,Locales sin servicio elegible,24847,No incorporarlos,Población definida por el padrón elegible
